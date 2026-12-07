@@ -88,17 +88,17 @@ Acredito que o aprendizado é um processo contínuo e estou sempre buscando novo
 ---
 
 
+
 <h2 align="center">📊 Estatísticas do GitHub</h2>
 
 <div align="center">
 
-<img height="180em"
-src="https://github-readme-stats.vercel.app/api?username=Anareis10&show_icons=true&bg_color=263746&title_color=FFFFFF&text_color=B8C7D9&icon_color=A99BEF&border_color=263746"/>
+<img height="180" src="./profile/stats.svg" />
 
-<img height="180em"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anareis10&layout=compact&bg_color=263746&title_color=FFFFFF&text_color=B8C7D9&border_color=263746"/>
+<img height="180" src="./profile/top-langs.svg" />
 
 </div>
+
 
 <div align="center">
 
