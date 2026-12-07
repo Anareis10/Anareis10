@@ -1,0 +1,44 @@
+
+<svg width="100%" height="180" viewBox="0 0 900 180"
+     xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#263746"/>
+      <stop offset="100%" stop-color="#172431"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="180" rx="14" fill="url(#bg)"/>
+
+  <circle cx="55" cy="35" r="3" fill="#A99BEF"/>
+  <circle cx="845" cy="145" r="4" fill="#829CCB"/>
+
+  <path d="M0 145 Q250 100 430 165"
+        stroke="#829CCB" opacity=".3" fill="none"/>
+
+  <text x="450" y="78"
+        text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="34" font-weight="bold"
+        fill="#FFFFFF">
+    Ana Clara Reis de Oliveira
+  </text>
+
+  <text x="450" y="112"
+        text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="17"
+        fill="#B8C7D9">
+    Desenvolvedora em formação | Desenvolvimento Web 👩🏻‍💻
+  </text>
+
+  <text x="450" y="145"
+        text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="13"
+        fill="#A99BEF">
+    ✦ Tecnologia • Criatividade • Inovação ✦
+  </text>
+
+</svg>
