@@ -86,22 +86,3 @@ Acredito que o aprendizado é um processo contínuo e estou sempre buscando novo
 <br/>
 
 ---
-
-
-
-<h2 align="center">📊 Estatísticas do GitHub</h2>
-
-<div align="center">
-
-<img height="180" src="./profile/stats.svg" />
-
-<img height="180" src="./profile/top-langs.svg" />
-
-</div>
-
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Anareis10&theme=tokyonight&hide_border=true"/>
-
-</div>
